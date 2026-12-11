@@ -58,7 +58,7 @@ const articles = [
             pseudo: "Mika35",
             date: "3 mars 2026 à 17:34",
             texte: "Des disparitions, des meurtres, une fusillade et maintenant un incendie criminel. Combien de temps allons-nous encore attendre avant de réagir ? Serrons nous les coudes et reprenons les choses en main. #LesSentinelles"
-        }
+        },
         {
             pseudo: "BreizhMysteres",
             date: "4 mars 2026 à 00:26",
