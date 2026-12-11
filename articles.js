@@ -1,6 +1,297 @@
 const articles = [
 
 
+
+    {
+    id: "rennes-insecurite-sentinelles",
+    titre: "Rennes face à la montée des violences : restons vigilants, restons unis",
+    date: "4 mars 2026",
+    dateISO: "2026-03-04",
+    auteur: "Clara Aubin",
+    image: "images/articles/sentinelle.png",
+    imageAlt: "logo des Sentinelle",
+    imageLegende: "Les nuits rennaises sont devenues une source d'inquiétude pour de nombreux habitants, la réponse ? Les Sentinelles.",
+    resume: "Alors que les violences se multiplient à Rennes et que les autorités annoncent de nouvelles mesures de sécurité, des habitants commencent à s'organiser. Aujourd'hui, je souhaite également prendre quelques instants pour m'adresser personnellement à vous.",
+
+    contenu: `<p>Chères lectrices, chers lecteurs,</p>
+
+        <p>Vous l'avez probablement remarqué, ces derniers temps, les articles relatant des faits particulièrement choquants se sont multipliés dans les pages du Veilleur Rennais. Agressions, disparitions inquiétantes, homicides, fusillade... Autant de sujets qui nous éloignent quelque peu de notre ligne éditoriale habituelle.</p>
+
+        <p>Lorsque j'ai créé Le Veilleur Rennais, mon ambition était avant tout de raconter la vie de notre ville et de ses habitants. Cette vie quotidienne qui se déroule souvent dans l'ombre des grands titres de l'actualité. Celle de nos commerçants, de nos artistes, de nos associations, mais aussi de ces inconnus que nous croisons chaque jour sans connaître leur histoire.</p>
+
+        <p>Cette ambition n'a pas changé. Ce sont malheureusement les événements récents qui viennent bouleverser notre actualité locale, et leur multiplication au cours de ces dernières nuits ne me permet plus de les considérer comme de simples faits divers isolés.</p>
+
+        <p>Vous connaissez mon attachement à la vie nocturne rennaise. Je passe une grande partie de mes nuits à parcourir les rues de notre ville, à rencontrer ses habitants, à découvrir de nouvelles adresses ou simplement à discuter avec ceux qui font vivre Rennes. Depuis quelque temps, ces conversations ont changé. On me parle moins des prochains concerts, des commerces ou des petites histoires de quartier. On me parle de peur, de colère et d'incompréhension.</p>
+
+        <p>Une inquiétude que je partage désormais.</p>
+
+        <p>Lors d'une récente conférence de presse, les représentants de la municipalité et des forces de l'ordre ont eux-mêmes reconnu une augmentation préoccupante de la criminalité sur le territoire rennais. De nouvelles mesures de sécurité devraient être mises en place prochainement, bien que nous n'en connaissions, à l'heure où j'écris ces lignes, ni la nature exacte ni le calendrier.</p>
+
+        <p>Les autorités ont néanmoins tenu à rassurer la population, affirmant que la situation était prise très au sérieux et que les moyens nécessaires seraient mobilisés. Des paroles que nous aimerions tous pouvoir accueillir avec confiance, mais qui semblent ne plus suffire à une partie des habitants.</p>
+
+        <h3>« Combien de temps allons-nous encore attendre ? »</h3>
+
+        <p>Il y a quelques jours, l'un des abonnés du Veilleur Rennais m'a contactée pour me parler d'une initiative à laquelle il participe depuis peu. Nous avons pris le temps d'échanger longuement et, à sa demande, je préserverai son anonymat.</p>
+
+        <p>Il fait partie des Sentinelles, un mouvement citoyen récemment apparu à Rennes, né de discussions entre habitants qui partagent le sentiment de ne plus être suffisamment protégés. Parmi eux se trouvent notamment d'anciens militaires, des professionnels de la sécurité, des commerçants et des citoyens de tous horizons.</p>
+
+        <p>Au fil de notre conversation, j'ai rapidement compris que son engagement était autant motivé par la peur que par une profonde colère.</p>
+
+        <p>« Cela fait des jours qu'on nous explique que la situation est sous contrôle. Pourtant, les gens continuent de disparaître, on tire dans nos bars et on retrouve des morts dans nos rues. Alors excusez-moi, mais j'ai un peu de mal à croire ce qu'on nous raconte. »</p>
+
+        <p>Lorsque je lui demande ce qu'il attend des mesures annoncées par les autorités, sa réponse est sans détour.</p>
+
+        <p>« Rien. Ou en tout cas, plus grand-chose. Ils ont les moyens, ils ont les caméras, ils ont les effectifs et pourtant personne ne semble capable de nous expliquer ce qui se passe dans cette ville. À un moment donné, il faut se demander si c'est vraiment une question de moyens. »</p>
+
+        <p>Il marque un silence avant de poursuivre.</p>
+
+        <p>« Ceux qui nous demandent de ne pas nous inquiéter ne sont pas ceux qui rentrent seuls à pied à deux heures du matin. Le jour où leurs propres enfants commenceront à disparaître, peut-être que les choses avanceront un peu plus vite. En attendant, c'est à nous de veiller sur les nôtres. »</p>
+
+        <p>Concrètement, les Sentinelles souhaitent mettre en place un réseau d'entraide entre habitants, organiser des rondes citoyennes et accompagner les personnes qui ne se sentent plus en sécurité lors de leurs déplacements nocturnes. Le mouvement entend également recueillir les témoignages de citoyens confrontés à des situations inquiétantes.</p>
+
+        <p>« On nous dit de laisser la police faire son travail. Très bien. Mais qui nous garantit que tout ce que nous signalons est réellement pris en compte ? Nous voulons au moins pouvoir échanger entre nous, savoir ce qui se passe dans nos quartiers et ne plus dépendre uniquement de ce que l'on veut bien nous dire. »</p>
+
+        <p>Curieuse de connaître l'ampleur réelle de cette initiative, je lui demande combien de personnes ont aujourd'hui rejoint le mouvement.</p>
+
+        <p>« Au départ, nous n'étions que quatre. Quatre personnes qui en avaient assez de discuter de la situation sans jamais rien faire. Aujourd'hui, nous sommes plusieurs dizaines et de nouveaux membres nous rejoignent chaque jour. Des centaines de personnes nous ont déjà contactés, certaines pour nous rejoindre, d'autres simplement pour nous témoigner leur soutien. Je crois que cela en dit long sur la colère des Rennais et sur leur volonté de ne plus subir la situation. »</p>
+
+        <p>Un engouement qui semble avoir surpris les initiateurs eux-mêmes et qui témoigne, au-delà de leur mouvement, d'un véritable besoin de solidarité et de sécurité parmi les habitants.</p>
+                
+        <p>Si vous souhaitez en apprendre davantage sur leur démarche ou échanger directement avec leurs membres, vous pouvez retrouver leur page Facebook : <a href="#" target="_blank" rel="noopener noreferrer">Les Sentinelles - Rennes</a>. Le mouvement communique également sur les réseaux sociaux à travers le hashtag <strong>#LesSentinelles</strong>.</p>
+
+        <p>Les autorités ont toutefois exprimé leurs réserves à l'égard de ce type d'initiative, rappelant que les missions de sécurité publique relèvent des forces de l'ordre et que les citoyens ne doivent en aucun cas chercher à rendre justice eux-mêmes.</p>
+
+        <p>Une mise en garde qui me paraît légitime. Je ne partage pas nécessairement toutes les inquiétudes exprimées par mon interlocuteur, et je ne voudrais pas que la colère de certains conduise à de nouvelles violences. Mais je serais bien incapable de lui reprocher cette volonté de protéger ses proches et de venir en aide aux autres. C'est même une démarche que je trouve profondément humaine et que je tenais à partager avec vous.</p>
+
+        <h3>⚠️Prenez soin de vous⚠️</h3>
+
+        <p>Je n'ai pas pour habitude de consacrer mes articles aux questions de sécurité publique ou de m'exprimer personnellement sur les décisions de nos élus. Pourtant, en terminant cet article, alors que la nuit touche à sa fin, j'éprouve le besoin de vous adresser quelques mots qui dépassent peut-être mon rôle habituel de journaliste.</p>
+
+        <p>Je vous demande sincèrement de faire attention à vous.</p>
+
+        <p>Si vous le pouvez, évitez les déplacements nocturnes qui ne sont pas nécessaires. Si vous devez sortir tard, essayez de ne pas le faire seuls. Raccompagnez vos amis, privilégiez les rues fréquentées et éclairées, prévenez vos proches et prenez quelques secondes pour vous assurer que chacun est bien rentré chez lui. Si vous êtes témoins d'une situation inquiétante, contactez les forces de l'ordre sans vous mettre vous-mêmes en danger.</p>
+
+        <p>Je mesure à quel point il est étrange pour moi de vous écrire ces recommandations. Moi qui, depuis les débuts de ce journal, vous invite à découvrir Rennes de nuit, à pousser la porte de ses bars, à rencontrer de nouvelles personnes et à profiter de tout ce que notre ville a à offrir.</p>
+
+        <p>Je ne voudrais surtout pas que nous perdions cela.</p>
+
+        <p>J'aurais préféré vous parler aujourd'hui de l'ouverture d'un petit commerce, d'un artiste rennais encore méconnu ou d'une belle initiative de quartier. Ce sont ces histoires que j'aime raconter, celles pour lesquelles j'ai créé ce journal et celles que j'espère pouvoir retrouver très prochainement.</p>
+
+        <p>En attendant, ne laissons pas la peur nous éloigner les uns des autres. Prenons des nouvelles de nos voisins, de nos amis et de ceux que nous savons isolés. Restons unis, même lorsque nous ne partageons pas tous les mêmes convictions ou les mêmes réponses face aux difficultés que traverse notre ville.</p>
+
+        <p>Et surtout, chères lectrices, chers lecteurs, prenez soin de vous. Je tiens à vous retrouver nombreux sous mes prochains articles, pour partager, je l'espère, de bien meilleures nouvelles.</p>
+
+        <p><em>Avec toute mon affection,</em><br>
+        <em>Clara Aubin.</em></p>
+
+        <p><strong>#LesSentinelles</strong></p>`,
+
+   commentaires: [
+    {
+        pseudo: "SosMika",
+        date: "4 mars 2026 à 06:42",
+        texte: "Merci Clara d'avoir pris le temps de nous écouter et de nous donner la parole. Nous ne sommes plus seuls et chaque jour nous sommes plus nombreux. Rennes appartient à ses habitants ! #LesSentinelles Rejoignez le combat !"
+    },
+    {
+        pseudo: "Claire",
+        date: "4 mars 2026 à 07:18",
+        texte: "Merci pour ces mots Clara ❤️ Mais promets-nous de suivre tes propres conseils aussi. On sait tous que tu passes tes nuits dehors et on tient à toi ! Prenez tous soin de vous."
+    },
+    {
+        pseudo: "BoulangerDuCentre",
+        date: "4 mars 2026 à 07:32",
+        texte: "Je commence le travail très tôt le matin et je peux vous assurer que l'ambiance dans le centre n'est plus la même. Ça fait du bien de voir que quelqu'un en parle."
+    },
+    {
+        pseudo: "Paul02",
+        date: "4 mars 2026 à 07:54",
+        texte: "J'aimerais bien savoir où en sont toutes les enquêtes dont tu nous as parlé ces dernières semaines. L'homme disparu début février, celui qui a été séquestré, l'agression dans le centre... On n'a plus aucune nouvelle de ces affaires."
+    },
+    {
+        pseudo: "Camille35",
+        date: "4 mars 2026 à 08:06",
+        texte: "Avec mes enfants je commence vraiment à m'inquiéter. On ne devrait pas avoir à se poser autant de questions avant de sortir de chez soi... Courage à tous ❤️"
+    },
+    {
+        pseudo: "Thomas35",
+        date: "4 mars 2026 à 08:32",
+        texte: "Autant je comprends l'idée de raccompagner les gens et de s'entraider, autant des anciens militaires qui organisent des rondes parce qu'ils ne font plus confiance à la police, ça ne me rassure pas spécialement."
+    },
+    {
+        pseudo: "Etudiante2Rennes2",
+        date: "4 mars 2026 à 08:47",
+        texte: "Depuis la fusillade mes parents m'appellent tous les soirs pour savoir si je suis bien rentrée. Avant je trouvais ça un peu excessif mais maintenant je les comprends."
+    },
+    {
+        pseudo: "Ancien2Rennes2",
+        date: "4 mars 2026 à 09:02",
+        texte: "Plus de trente ans que je vis à Rennes. J'en ai connu des périodes difficiles mais je n'ai jamais vu autant d'événements inquiétants en si peu de temps. Quelle tristesse."
+    },
+    {
+        pseudo: "Mélanie",
+        date: "4 mars 2026 à 09:14",
+        texte: "Je te lis depuis les débuts du Veilleur et je crois que c'est la première fois que je te sens aussi inquiète. J'espère qu'on retrouvera bientôt tes petits articles qui nous font découvrir de belles choses. Prends bien soin de toi Clara ❤️"
+    },
+    {
+        pseudo: "Ermine35",
+        date: "4 mars 2026 à 09:26",
+        texte: "J'ai relu plusieurs de tes articles de février ce matin. Pris séparément on pourrait se dire que ce sont de simples faits divers, mais quand on les remet tous dans l'ordre c'est assez inquiétant..."
+    },
+    {
+        pseudo: "PapaRennais",
+        date: "4 mars 2026 à 09:41",
+        texte: "Ma fille commence à sortir le soir avec ses amis. Je ne veux pas l'enfermer à la maison mais je ne suis franchement plus tranquille. Si les Sentinelles peuvent aider les jeunes à rentrer en sécurité, je trouve l'idée excellente."
+    },
+    {
+        pseudo: "SosMika",
+        date: "4 mars 2026 à 10:07",
+        texte: "@Thomas35 Personne ne vous oblige à nous rejoindre. Mais ne reprochez pas à ceux qui veulent agir de faire ce que d'autres ne font pas. Nous sommes des habitants comme vous, pas des criminels."
+    },
+    {
+        pseudo: "RennesCentre",
+        date: "4 mars 2026 à 10:26",
+        texte: "Je viens de rejoindre leur groupe Facebook. Au moins on pourra discuter de ce qui se passe dans notre quartier sans attendre trois jours qu'on nous explique que tout va bien."
+    },
+    {
+        pseudo: "Lola_R",
+        date: "4 mars 2026 à 10:39",
+        texte: "Mon amie qui était présente lors de l'agression de la semaine dernière n'ose quasiment plus sortir le soir. Merci de prendre tout ça au sérieux Clara."
+    },
+    {
+        pseudo: "Nicolas35",
+        date: "4 mars 2026 à 10:52",
+        texte: "Il y a encore dix jours on discutait de concerts sur ce journal... Ça fait bizarre de voir à quel point les choses ont changé aussi rapidement."
+    },
+    {
+        pseudo: "MarieR",
+        date: "4 mars 2026 à 11:08",
+        texte: "Une pensée aussi pour tous ceux qui travaillent la nuit et qui n'ont malheureusement pas le choix de rester chez eux. Les soignants, les agents d'entretien, les commerçants... Bon courage à vous tous."
+    },
+    {
+        pseudo: "Leo35",
+        date: "4 mars 2026 à 11:23",
+        texte: "On peut reconnaître qu'il y a un problème sans commencer à imaginer que la mairie et la police nous cachent quelque chose. Attention à ne pas tomber dans la paranoïa collective."
+    },
+    {
+        pseudo: "Nico35",
+        date: "4 mars 2026 à 11:37",
+        texte: "Je ne sais pas trop quoi penser des Sentinelles mais si ça permet aux gens de se parler et de s'entraider c'est déjà une bonne chose. Force à tous les Rennais ❤️"
+    },
+    {
+        pseudo: "Maxou35",
+        date: "4 mars 2026 à 11:49",
+        texte: "Après ce qui s'est passé au Saint-Jacques je comprends complètement leur colère. On aurait pu avoir beaucoup plus de morts samedi dernier."
+    },
+    {
+        pseudo: "Anne_A_Conda",
+        date: "4 mars 2026 à 12:03",
+        texte: "Entre les sirènes qui nous ont réveillés lundi et toutes ces histoires de disparitions, je dors de moins en moins bien. Merci pour cet article."
+    },
+    {
+        pseudo: "Thomas35",
+        date: "4 mars 2026 à 12:16",
+        texte: "@SosMika Je ne vous traite pas de criminels. Je dis simplement que la colère n'est pas toujours bonne conseillère. J'espère que vous saurez garder la tête froide."
+    },
+    {
+        pseudo: "L2Info",
+        date: "4 mars 2026 à 12:28",
+        texte: "Il y a des Sentinelles du côté de Beaulieu aussi ? Je rentre souvent tard du campus et ça pourrait être intéressant d'avoir un groupe pour faire le trajet ensemble."
+    },
+    {
+        pseudo: "ArtEtRue",
+        date: "4 mars 2026 à 12:46",
+        texte: "Ce serait vraiment triste que Rennes perde toute sa vie nocturne à cause de ces événements. Les artistes, les bars et les petites salles ont besoin de nous aussi. Ne les oublions pas."
+    },
+    {
+        pseudo: "Paul02",
+        date: "4 mars 2026 à 13:17",
+        texte: "@Leo35 Je ne crois pas au complot mais j'aimerais quand même avoir des réponses. On nous parle systématiquement d'enquêtes en cours et ensuite plus rien. C'est frustrant."
+    },
+    {
+        pseudo: "LenaRGB",
+        date: "4 mars 2026 à 13:52",
+        texte: "Je devais aller voir un concert avec une amie ce week-end mais elle ne veut plus y aller depuis la fusillade. Ça me rend tellement triste de voir notre ville devenir comme ça."
+    },
+    {
+        pseudo: "BretonRimeAvecCon",
+        date: "4 mars 2026 à 14:26",
+        texte: "Des mesures seront prises prochainement. Traduction : on ne sait pas quoi faire mais on espère que vous aurez oublié d'ici la prochaine conférence de presse."
+    },
+    {
+        pseudo: "Marie",
+        date: "4 mars 2026 à 14:48",
+        texte: "Merci Clara. Que l'on soit d'accord ou non avec les Sentinelles, n'oublions pas que derrière chaque fait divers il y a des victimes et des familles qui souffrent. ❤️"
+    },
+    {
+        pseudo: "BeauPierrot",
+        date: "4 mars 2026 à 15:32",
+        texte: "Est-ce qu'on a finalement eu des nouvelles d'Émilie de La Petite Trouvaille ? Je repense souvent à cette fermeture du jour au lendemain. J'espère vraiment qu'elle va bien."
+    },
+    {
+        pseudo: "SarahR",
+        date: "4 mars 2026 à 16:17",
+        texte: "Je découvre ce journal grâce au partage de votre article sur Facebook. Ça change de certains médias qui se contentent de faire des titres anxiogènes. Merci pour votre travail."
+    },
+    {
+        pseudo: "SosMika",
+        date: "4 mars 2026 à 17:04",
+        texte: "Nous recevons énormément de messages depuis ce matin. Merci à tous pour votre confiance ! Nous allons essayer de répondre à chacun, soyez patients. Ensemble nous pouvons changer les choses. #LesSentinelles"
+    },
+    {
+        pseudo: "Maximus_Totalus",
+        date: "4 mars 2026 à 17:38",
+        texte: "Je suis partagé. Je trouve ça bien que les gens s'organisent mais je n'ai pas envie non plus de devoir justifier ma présence dans la rue devant des inconnus parce que je rentre tard."
+    },
+    {
+        pseudo: "ThomasRock",
+        date: "4 mars 2026 à 18:12",
+        texte: "J'étais au concert de Velvet June samedi. Je ne souhaite à personne de vivre ce genre de soirée. Depuis, j'ai beaucoup de mal à entendre les autorités nous dire de ne pas nous inquiéter."
+    },
+    {
+        pseudo: "BretonneEtMignonne",
+        date: "4 mars 2026 à 18:47",
+        texte: "Une grosse pensée pour tous les Rennais et particulièrement pour ceux qui vivent seuls. N'hésitez pas à aller voir vos voisins, surtout les plus âgés. ❤️"
+    },
+    {
+        pseudo: "XxYann35",
+        date: "4 mars 2026 à 19:23",
+        texte: "Ancien militaire ici. Je suis content de voir que des gens veulent se rendre utiles mais j'espère que les responsables du mouvement sauront rappeler à leurs membres les limites de leur rôle."
+    },
+    { 
+        pseudo: "Claire",
+        date: "4 mars 2026 à 19:41",
+        texte: "Ça fait plaisir de voir autant de monde dans les commentaires pour une fois. Même si on n'est pas tous d'accord, restons bienveillants entre nous 🥰"
+    },
+    {
+        pseudo: "MathieuLeBG",
+        date: "4 mars 2026 à 19:53",
+        texte: "J'ai rejoint les Sentinelles cet après-midi. Marre de me réveiller chaque matin avec une nouvelle mauvaise nouvelle. Si je peux me rendre utile je le ferai. #LesSentinelles"
+    },
+    {
+        pseudo: "Mélanie",
+        date: "4 mars 2026 à 20:16",
+        texte: "@BeauPierrot Je me pose la même question pour Émilie... J'espère qu'elle a simplement décidé de changer de vie. Avec tout ce qui se passe on finit par imaginer le pire."
+    },
+    {
+        pseudo: "BreizhMysteres",
+        date: "4 mars 2026 à 20:38",
+        texte: "Les premières torches s'allument. Elles réchauffent et rassurent ceux qui se rassemblent autour d'elles. Comme autrefois... Prenez soin de vous, chère Clara. 🌹"
+    },
+    {
+        pseudo: "Ermine35",
+        date: "4 mars 2026 à 21:12",
+        texte: "En tout cas merci de continuer à couvrir l'actualité locale Clara. On ne te le dit probablement pas assez mais ton travail est précieux."
+    },
+    {
+        pseudo: "RennesCentre",
+        date: "4 mars 2026 à 21:45",
+        texte: "Pratiquement 40 commentaires sous un article du Veilleur, je crois que je n'avais encore jamais vu ça. Visiblement on avait tous besoin d'en parler."
+    }
+
+]
+},
+
+
 {
     id: "incendie-ancien-arvor",
     titre: "Incendie de l'ancien Arvor : la piste criminelle privilégiée",
@@ -45,7 +336,7 @@ const articles = [
             texte: "Tellement de souvenirs dans ce cinéma... Heureusement que la façade est encore debout. J'espère vraiment qu'ils vont en faire quelque chose de culturel et pas encore des appartements de luxe."
         },
         {
-            pseudo: "AnneB",
+            pseudo: "Anne_A_Conda",
             date: "3 mars 2026 à 11:18",
             texte: "J'habite à deux rues, on entendait les sirènes en pleine nuit. Heureusement que personne n'a été blessé. Merci aux pompiers."
         },
@@ -55,7 +346,7 @@ const articles = [
             texte: "Il aura fallu attendre que le bâtiment brûle pour qu'on se décide enfin à s'occuper de son avenir..."
         },
         {
-            pseudo: "Mika35",
+            pseudo: "SosMika",
             date: "3 mars 2026 à 17:34",
             texte: "Des disparitions, des meurtres, une fusillade et maintenant un incendie criminel. Combien de temps allons-nous encore attendre avant de réagir ? Serrons nous les coudes et reprenons les choses en main. #LesSentinelles"
         },
@@ -106,7 +397,7 @@ const articles = [
                 texte: "Oh non... Émilie était vraiment adorable. Le quartier va être un peu plus sombre sans notre antiquaire préférée... J'espère surtout que tout va bien ❤️"
             },
             {
-                pseudo: "PierrotB",
+                pseudo: "BeauPierrot",
                 date: "1er mars 2026 à 19:22",
                 texte: "Vraiment dommage. Elle m'avait retrouvé l'origine d'une vieille plaque récupérée chez mes parents alors que personne dans la famille ne savait d'où elle venait. Une vraie passionnée."
             },
@@ -347,7 +638,7 @@ const articles = [
             <p>[....]</p>`,
         commentaires: [
             {
-                pseudo: "LenaR",
+                pseudo: "LenaRGB",
                 date: "23 février 2026 à 15:42",
                 texte: "Je l'ai déjà vue chanter deux fois, elle a vraiment une voix incroyable. Ça donne envie d'y retourner !"
             },
@@ -362,7 +653,7 @@ const articles = [
                 texte: "Je ne connaissais pas du tout, je viens d'écouter quelques morceaux et franchement j'aime beaucoup !"
             },
             {
-                pseudo: "ThomasR",
+                pseudo: "ThomasRock",
                 date: "27 février 2026 à 12:31",
                 texte: "Présent samedi ! Ça fait un moment que je voulais les voir en concert 😁"
             }
@@ -663,7 +954,7 @@ const articles = [
             texte: "On oublie parfois tout le travail qu'il y a derrière ce genre d'événement 👏"
         },
         {
-            pseudo: "Bretonne35",
+            pseudo: "BretonneEtMignonne",
             date: "25 décembre 2025 à 21:16",
             texte: "Joyeux Noël à tous ! 🎄🎁"
         }
