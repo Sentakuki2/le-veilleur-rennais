@@ -112,7 +112,7 @@ const articles = [
         {
             pseudo: "Maximus_Totalus",
             date: "4 mars 2026 à 19:26",
-            texte: "Oh putain !!! 😨 Je suis sûr d'avoir vu l'un de ces deux types au Penny Lane cette nuit ! Vers 2h, juste avant la fermeture. Il a fait sortir un mec exactement comme dans votre article ! On en a même rigolé avec mes potes tellement c'était bizarre de le voir obéir comme ça... Mais bordel le mec n'est jamais revenu !! 😰 J'ai peut-être assisté à un meurtre... Je vais appeler la police."
+            texte: "Oh putain !!! 😨 Je suis sûr d'avoir vu l'un de ces deux types au Penny Lane cette nuit ! juste avant la fermeture. Il a fait sortir un mec exactement comme dans votre article ! On en a même rigolé avec mes potes tellement c'était bizarre de le voir obéir comme ça... Mais bordel le mec n'est jamais revenu !! 😰 J'ai peut-être assisté à un meurtre... Je vais appeler la police."
         },
         {
             pseudo: "policier_insoumis",
