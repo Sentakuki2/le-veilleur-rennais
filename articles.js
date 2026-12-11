@@ -1,14 +1,131 @@
 const articles = [
 
-
-
     {
-    id: "rennes-insecurite-sentinelles",
-    titre: "Rennes face à la montée des violences : restons vigilants, restons unis",
-    date: "4 mars 2026",
+    id: "double-homicide-rennes",
+    titre: "Double homicide à Rennes : deux suspects recherchés, de nouvelles mesures de sécurité annoncées",
+    date: "4 mars 2026 à 17h48",
     dateISO: "2026-03-04",
     auteur: "Clara Aubin",
-    image: "images/articles/sentinelle.png",
+    image: "images/articles/police_enquete.png",
+    imageAlt: "Présence policière dans une rue pavée",
+    imageLegende: "Les forces de l'ordre poursuivent leurs investigations à la suite de la découverte des deux corps. Photo d'illustration.",
+    resume: "Deux personnes ont été retrouvées mortes dans une benne à ordures après avoir quitté un bar en compagnie de deux individus, dans des circonstances troublantes. La police diffuse les portraits-robots de deux suspects, tandis que la municipalité annonce vouloir restreindre les horaires d'ouverture des bars et que l'hypothèse d'un couvre-feu nocturne est désormais évoquée.",
+    contenu: `<p>Quelques heures seulement après notre appel à la vigilance publié ce matin, nous apprenons qu'un nouveau drame s'est produit dans notre ville.</p>
+
+        <p>Deux personnes ont été retrouvées mortes dans une benne à ordures, dans une ruelle située à proximité d'un bar en périphérie du centre-ville de Rennes. La piste du double homicide est privilégiée par les enquêteurs et deux individus sont actuellement recherchés.</p>
+
+        <h3>Un comportement qui a intrigué plusieurs témoins</h3>
+
+        <p>Selon les premiers témoignages recueillis, les deux victimes se trouvaient dans un petit établissement fréquenté principalement par des habitués et des travailleurs de passage.</p>
+
+        <p>La première victime, un chauffeur routier, aurait discuté un moment avec l'un des deux suspects avant de l'accompagner à l'extérieur de l'établissement pour fumer une cigarette.</p>
+
+        <p>« Ils discutaient tranquillement depuis un moment. Quand je les ai vus sortir ensemble, je n'y ai pas vraiment prêté attention. Rien ne semblait anormal », nous raconte un habitué de l'établissement, qui souhaite conserver son anonymat.</p>
+
+        <p>Les circonstances dans lesquelles la seconde victime a quitté le bar semblent en revanche avoir davantage marqué les personnes présentes.</p>
+
+        <p>Plusieurs témoins rapportent que le second suspect se serait simplement approché de la victime avant de lui adresser quelques mots. L'homme se serait alors immédiatement levé pour le suivre, sans prononcer un seul mot.</p>
+
+        <p>« Cette personne est arrivée devant lui, l'a regardé droit dans les yeux et lui a simplement dit : "Suis-moi". Le type s'est levé aussitôt. Il n'a posé aucune question, il n'a même pas répondu. Il l'a suivi comme un zombie. Je vous assure que c'était vraiment bizarre à voir », témoigne un client encore troublé par la scène.</p>
+
+        <p>Un autre habitué confirme avoir été surpris par cette attitude, décrivant un homme au regard absent, qui semblait avoir momentanément perdu tout intérêt pour ce qui l'entourait. Il aurait même laissé son verre à peine entamé sur le comptoir.</p>
+
+        <p>Si ce comportement a intrigué plusieurs clients, aucun d'entre eux n'a toutefois jugé nécessaire d'intervenir. Aucune menace ni violence physique n'avait été observée à l'intérieur de l'établissement.</p>
+
+        <p>Les corps des deux victimes ont été découverts par la suite dans une benne à ordures située dans une ruelle à proximité du bar.</p>
+
+        <p>Les enquêteurs cherchent désormais à déterminer si les victimes connaissaient les deux individus recherchés ou si ces rencontres étaient fortuites. À ce stade, aucun mobile n'a été communiqué par les autorités.</p>
+
+        <h3>Des circonstances particulièrement troublantes</h3>
+
+        <p>Les causes exactes de la mort des deux victimes n'ont pas encore été communiquées par les autorités.</p>
+
+        <p>Selon une source proche de l'enquête avec laquelle nous avons pu échanger cet après-midi, l'état des corps aurait néanmoins suscité une profonde incompréhension parmi les premiers intervenants. Les deux victimes présenteraient notamment des signes d'une perte de sang particulièrement importante, difficile à expliquer au regard des premières constatations.</p>
+
+        <p>Plusieurs personnes évoquent également une absence presque totale de traces de sang à proximité des corps.</p>
+
+        <p>Ces informations restent toutefois à prendre avec précaution. Aucune confirmation officielle ne nous a été apportée à l'heure où nous publions ces lignes. Les examens médico-légaux devraient permettre d'en apprendre davantage sur les circonstances de leur décès.</p>
+
+        <h3>La police diffuse deux portraits-robots</h3>
+
+        <p>Avec l'autorisation du parquet de Rennes, les forces de l'ordre ont diffusé en fin d'après-midi un appel à témoins accompagné des portraits-robots de deux individus recherchés dans le cadre de cette affaire.</p>
+
+        <p>Ces portraits ont été réalisés à partir des descriptions fournies par plusieurs personnes présentes dans l'établissement au moment des faits.</p>
+
+        <p>Nous relayons ci-dessous le document communiqué par les autorités :</p>
+
+        <p>📄 <a href="documents/appel-temoins-04032026.pdf" target="_blank" rel="noopener noreferrer"><strong>Consulter l'appel à témoins et les portraits-robots des deux suspects</strong></a></p>
+
+        <p>Toute personne susceptible de reconnaître ces individus ou disposant d'informations utiles à l'enquête est invitée à prendre contact avec les services de police.</p>
+
+        <p>Les autorités rappellent qu'il ne faut en aucun cas chercher à intervenir soi-même.</p>
+
+        <h3>Fermeture des bars à 23 heures : vers un couvre-feu nocturne ?</h3>
+
+        <p>Alors que la municipalité et les forces de l'ordre annonçaient récemment la mise en place prochaine de nouvelles mesures de sécurité, ce double homicide semble avoir précipité les discussions entre la mairie et la préfecture d'Ille-et-Vilaine.</p>
+
+        <p>La municipalité a annoncé en fin d'après-midi son intention d'imposer la fermeture des bars et des établissements nocturnes à 23 heures, tous les soirs et jusqu'à nouvel ordre.</p>
+
+        <p>Cette mesure pourrait entrer en vigueur dans les prochains jours. Ses modalités exactes doivent encore être précisées en concertation avec les services de la préfecture.</p>
+
+        <p>Plusieurs sources nous indiquent également que l'instauration d'un couvre-feu nocturne sur tout ou partie du territoire rennais serait désormais sérieusement envisagée par les autorités.</p>
+
+        <p>Aucune décision définitive n'a cependant été annoncée concernant cette dernière mesure.</p>
+
+        <p>Ces annonces suscitent déjà de nombreuses inquiétudes parmi les professionnels de la nuit. Pour les bars, les restaurants, les salles de spectacle et les discothèques, une telle restriction pourrait avoir des conséquences économiques considérables.</p>
+
+        <p>Nous consacrerons prochainement un article à ces mesures et à leurs conséquences sur la vie quotidienne des Rennais.</p>
+
+        <h3>Quelques mots avant que la nuit ne tombe</h3>
+
+        <p>Ce matin, en terminant mon article, je vous confiais mon inquiétude face aux événements qui se multiplient dans notre ville. J'espérais sincèrement pouvoir vous parler d'autre chose lors de notre prochaine publication.</p>
+
+        <p>Je ne pensais pas devoir revenir vers vous avec une nouvelle aussi terrible avant même la fin de cette journée.</p>
+
+        <p>J'ai pris le temps de lire une grande partie de vos commentaires et des nombreux messages que vous m'avez adressés aujourd'hui. Je vous remercie sincèrement pour vos témoignages, votre bienveillance et cette solidarité dont beaucoup d'entre vous font preuve.</p>
+
+        <p>À l'heure où j'écris ces lignes, la nuit s'apprête à tomber sur Rennes.</p>
+
+        <p>Je ne peux malheureusement que renouveler les recommandations formulées ce matin. Évitez les déplacements nocturnes qui ne sont pas nécessaires, ne restez pas seuls si vous devez sortir et veillez les uns sur les autres.</p>
+
+        <p>Mes pensées vont également aux proches des deux victimes.</p>
+
+        <p>Nous vous tiendrons informés dès que de nouveaux éléments nous parviendront.</p>
+
+        <p>Prenez soin de vous.</p>
+
+        <p><em>Clara Aubin.</em></p>
+
+        <p><strong>À lire également :</strong> <a href="article.html?id=rennes-insecurite-sentinelles">Rennes face à la montée des violences : restons vigilants, restons unis.</a></p>`,
+
+    commentaires: [
+        {
+            pseudo: "SosMika",
+            date: "4 mars 2026 à 17:54",
+            texte: "Deux morts supplémentaires et la seule réponse de nos élus serait de fermer nos bars et de nous enfermer chez nous ? Depuis quand est-ce aux citoyens honnêtes de subir les conséquences des actes de ces criminels ? Ce sont EUX qui devraient avoir peur de sortir dans nos rues, pas nous ! Rejoignez-nous. #LesSentinelles"
+        },
+        {
+            pseudo: "Claire",
+            date: "4 mars 2026 à 18:07",
+            texte: "Oh non... Pas encore... 😢 Ton article de ce matin m'avait déjà beaucoup inquiétée mais là je ne sais même plus quoi dire. S'il te plaît Clara, fais vraiment attention à toi ce soir. Une pensée pour les familles des victimes. ❤️"
+        },
+        {
+            pseudo: "Maximus_Totalus",
+            date: "4 mars 2026 à 19:26",
+            texte: "Oh putain !!! 😨 Je suis sûr d'avoir vu l'un de ces deux types au Penny Lane cette nuit ! Vers 2h, juste avant la fermeture. Il a fait sortir un mec exactement comme dans votre article ! On en a même rigolé avec mes potes tellement c'était bizarre de le voir obéir comme ça... Mais bordel le mec n'est jamais revenu !! 😰 J'ai peut-être assisté à un meurtre... Je vais appeler la police."
+        }
+    ]
+},
+
+
+
+{
+    id: "rennes-insecurite-sentinelles",
+    titre: "Rennes face à la montée des violences : restons vigilants, restons unis",
+    date: "4 mars 2026 à 6h27",
+    dateISO: "2026-03-04",
+    auteur: "Clara Aubin",
+    image: "images/articles/sentinel.png",
     imageAlt: "logo des Sentinelle",
     imageLegende: "Les nuits rennaises sont devenues une source d'inquiétude pour de nombreux habitants, la réponse ? Les Sentinelles.",
     resume: "Alors que les violences se multiplient à Rennes et que les autorités annoncent de nouvelles mesures de sécurité, des habitants commencent à s'organiser. Aujourd'hui, je souhaite également prendre quelques instants pour m'adresser personnellement à vous.",
@@ -239,7 +356,7 @@ const articles = [
     },
     {
         pseudo: "Maximus_Totalus",
-        date: "4 mars 2026 à 17:38",
+        date: "4 mars 2026 à 17:16",
         texte: "Je suis partagé. Je trouve ça bien que les gens s'organisent mais je n'ai pas envie non plus de devoir justifier ma présence dans la rue devant des inconnus parce que je rentre tard."
     },
     {
@@ -561,7 +678,7 @@ const articles = [
                 texte: "Déjà fait une de leurs nuits l'année dernière, l'ambiance était vraiment cool !"
             },
             {
-                pseudo: "Maxime35",
+                pseudo: "Maximus_Totalus",
                 date: "28 février 2026 à 10:17",
                 texte: "J'en sors encore fatigué 😂 Super ambiance toute la nuit, par contre la séance de 4h du matin a été difficile à tenir ! À refaire."
             }
