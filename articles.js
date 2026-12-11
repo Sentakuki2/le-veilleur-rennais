@@ -113,6 +113,11 @@ const articles = [
             pseudo: "Maximus_Totalus",
             date: "4 mars 2026 à 19:26",
             texte: "Oh putain !!! 😨 Je suis sûr d'avoir vu l'un de ces deux types au Penny Lane cette nuit ! Vers 2h, juste avant la fermeture. Il a fait sortir un mec exactement comme dans votre article ! On en a même rigolé avec mes potes tellement c'était bizarre de le voir obéir comme ça... Mais bordel le mec n'est jamais revenu !! 😰 J'ai peut-être assisté à un meurtre... Je vais appeler la police."
+        },
+        {
+            pseudo: "policier_insoumis",
+            date: "4 mars 2026 à 19:42",
+            texte: "Puisqu'on commence enfin à parler des corps retrouvés sans sang, sachez qu'il y a quelques jours à peine, deux cadavres ont été découverts à l'autre bout de la ville, dans le secteur de Villejean. L'un d'eux était pratiquement vidé de son sang. Vous en avez entendu parler dans la presse ? Non, évidemment. Et croyez-moi, je suis bien placé pour savoir de quoi je parle. On nous demande de fermer les yeux, de ne rien dire et de continuer comme si de rien n'était. J'en ai assez de couvrir les mensonges de ma hiérarchie. Les Rennais ont le droit de savoir ce qui se passe réellement dans leur ville. Soutien total aux Sentinelles. #LesSentinelles"
         }
     ]
 },
@@ -330,6 +335,11 @@ const articles = [
         texte: "Je devais aller voir un concert avec une amie ce week-end mais elle ne veut plus y aller depuis la fusillade. Ça me rend tellement triste de voir notre ville devenir comme ça."
     },
     {
+        pseudo: "Korrigolo",
+        date: "4 mars 2026 à 14:03",
+        texte: "#LesSentinelles"
+    },
+    {
         pseudo: "BretonRimeAvecCon",
         date: "4 mars 2026 à 14:26",
         texte: "Des mesures seront prises prochainement. Traduction : on ne sait pas quoi faire mais on espère que vous aurez oublié d'ici la prochaine conférence de presse."
@@ -402,7 +412,7 @@ const articles = [
     {
         pseudo: "RennesCentre",
         date: "4 mars 2026 à 21:45",
-        texte: "Pratiquement 40 commentaires sous un article du Veilleur, je crois que je n'avais encore jamais vu ça. Visiblement on avait tous besoin d'en parler."
+        texte: " des dizaines de commentaires sous un article du Veilleur, je crois que je n'avais encore jamais vu ça. Visiblement on avait tous besoin d'en parler."
     }
 
 ]
