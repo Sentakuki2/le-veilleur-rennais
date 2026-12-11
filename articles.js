@@ -1,5 +1,73 @@
 const articles = [
 
+
+{
+    id: "incendie-ancien-arvor",
+    titre: "Incendie de l'ancien Arvor : la piste criminelle privilégiée",
+    date: "3 mars 2026",
+    dateISO: "2026-03-03",
+    auteur: "Clara Aubin",
+    image: "images/articles/arvor.png",
+    imageAlt: "La façade de l'ancien cinéma Arvor après l'incendie",
+    imageLegende: "L'ancien cinéma Arvor, rue d'Antrain, au lendemain de l'incendie. Le bâtiment historique présente d'importants dégâts à l'intérieur.",
+    resume: "Un incendie s'est déclaré dans l'ancien cinéma Arvor dans la nuit du dimanche 1er au lundi 2 mars. Si aucun blessé n'est à déplorer, les premiers éléments de l'enquête orientent les policiers vers un acte volontaire. La municipalité a annoncé sa volonté de préserver et de réhabiliter le bâtiment.",
+
+    contenu: `<p>Les habitants de la rue d'Antrain ont été réveillés dans la nuit du dimanche 1er au lundi 2 mars par l'intervention des sapeurs-pompiers. Un incendie venait de se déclarer à l'intérieur de l'ancien cinéma Arvor, fermé au public depuis plusieurs années.</p>
+
+        <p>Plusieurs véhicules de secours ont été mobilisés pour maîtriser le sinistre. L'intervention des pompiers a permis d'éviter la propagation des flammes aux bâtiments voisins. Aucun blessé n'est à déplorer.</p>
+
+        <p>Si la façade caractéristique de l'ancien cinéma semble avoir été relativement épargnée, les dégâts à l'intérieur du bâtiment sont en revanche importants. Un périmètre de sécurité a été installé afin de permettre aux enquêteurs et aux experts d'intervenir.</p>
+
+        <h3>La piste d'un incendie volontaire privilégiée</h3>
+
+        <p>Les premières constatations effectuées sur place orienteraient les enquêteurs vers une origine criminelle. La police privilégie actuellement la piste d'un incendie volontaire, sans toutefois avoir communiqué sur les éléments permettant d'étayer cette hypothèse.</p>
+
+        <p>À ce stade, aucun suspect n'a été officiellement identifié et les motivations à l'origine de cet acte restent inconnues.</p>
+
+        <h3>Une nouvelle vie pour l'ancien cinéma ?</h3>
+
+        <p>Installé pendant plusieurs décennies rue d'Antrain, le cinéma Arvor avait quitté ses locaux historiques en 2020 avant de rouvrir dans un nouveau bâtiment à proximité de la gare en 2021. Son ancienne adresse reste néanmoins profondément ancrée dans la mémoire de nombreux Rennais.</p>
+
+        <p>Au lendemain du sinistre, la municipalité a annoncé sa volonté d'engager les démarches nécessaires à la sauvegarde et à la réhabilitation du bâtiment. Une expertise devra notamment permettre d'évaluer l'état de sa structure et les possibilités de conservation de sa façade.</p>
+
+        <p>La Ville souhaite que le lieu puisse retrouver, à terme, une vocation culturelle. Plusieurs pistes pourraient être étudiées, notamment la création d'une salle de spectacle ou d'un espace dédié aux arts vivants.</p>
+
+        <p>Aucun calendrier de travaux n'a cependant été annoncé. La priorité reste pour l'instant la sécurisation du bâtiment et la poursuite de l'enquête.</p>
+
+        <p>La police invite toute personne ayant remarqué une activité inhabituelle aux abords de l'ancien cinéma dans la nuit du 1er au 2 mars à prendre contact avec les enquêteurs.</p>
+
+        <p>[....]</p>`,
+
+    commentaires: [
+        {
+            pseudo: "Ancien2Rennes2",
+            date: "3 mars 2026 à 09:42",
+            texte: "Tellement de souvenirs dans ce cinéma... Heureusement que la façade est encore debout. J'espère vraiment qu'ils vont en faire quelque chose de culturel et pas encore des appartements de luxe."
+        },
+        {
+            pseudo: "AnneB",
+            date: "3 mars 2026 à 11:18",
+            texte: "J'habite à deux rues, on entendait les sirènes en pleine nuit. Heureusement que personne n'a été blessé. Merci aux pompiers."
+        },
+        {
+            pseudo: "Thomas35",
+            date: "3 mars 2026 à 15:07",
+            texte: "Il aura fallu attendre que le bâtiment brûle pour qu'on se décide enfin à s'occuper de son avenir..."
+        },
+        {
+            pseudo: "Mika35",
+            date: "3 mars 2026 à 17:34",
+            texte: "Des disparitions, des meurtres, une fusillade et maintenant un incendie criminel. Combien de temps allons-nous encore attendre avant de réagir ? Serrons nous les coudes et reprenons les choses en main. #LesSentinelles"
+        }
+        {
+            pseudo: "BreizhMysteres",
+            date: "4 mars 2026 à 00:26",
+            texte: "Certains ne verront là qu'un vieux cinéma abandonné. Pourtant, ce bâtiment portait en lui des décennies de souvenirs. Quelle tristesse de voir notre patrimoine souffrir ainsi, par la seule volonté de quelques imbéciles."
+        }
+    ]
+},
+
+
     {
         id: "fermeture-petite-trouvaille",
         titre: "La Petite Trouvaille ferme définitivement ses portes",
